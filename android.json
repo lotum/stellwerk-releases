@@ -1,6 +1,6 @@
 {
-  "versionName": "0.34.1",
-  "versionCode": 29936762,
-  "url": "https://lotum.github.io/stellwerk-android-releases/Stellwerk-0.34.1.apk",
-  "notes": "• Mac: the team host's sign-in (GitHub, then Claude) and Settings → Claude's sign-in sheets now look like the rest of the Mac window and take clicks again. After switching to a team Mac, the sign-in's buttons and fields could ignore every click. Mac only: the phones keep their screens."
+  "versionName": "0.34.2",
+  "versionCode": 29937135,
+  "url": "https://lotum.github.io/stellwerk-android-releases/Stellwerk-0.34.2.apk",
+  "notes": "• Mac: the window no longer freezes for good in the project list (since sections in 0.31; seen on macOS 26). The list's rows are no longer lazy, which SwiftUI got stuck re-measuring.\n• Mac: the window no longer freezes for minutes when the Mac's audio hangs. The completion sound and the Front Desk's ring play off the main thread. A frozen window now goes into the host log (\"Window froze\") with a `freeze-<date>.txt` sample beside it, also on a Mac that only shows another Mac's agents.\n• Mac: no more crash opening Settings in a team host's window"
 }
